@@ -1,8 +1,10 @@
 https://raw.githubusercontent.com/cielavenir/deb-get-cielavenir/master/02-cielavenir
 deno
 eza
+gitea-cli
 #fzf  # supported by 01-main
 #k9s  # supported by 01-main
+teamcity
 uv
 yq
 #yt-dlp  # use deb-multimedia.org

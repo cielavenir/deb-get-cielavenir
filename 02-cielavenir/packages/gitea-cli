@@ -1,0 +1,10 @@
+DEFVER=1
+ARCHS_SUPPORTED="amd64 arm64 armhf"
+get_website "https://gitea.com/api/v1/repos/gitea/cli/releases/latest"
+if [ "${ACTION}" != "prettylist" ]; then
+    URL=$(grep -o "https://[^\"]*_${HOST_ARCH}\.deb" "${CACHE_FILE}" | head -n 1)
+    VERSION_PUBLISHED=$(cut -d '/' -f 8 <<< "${URL}" | sed 's/^v//')
+fi
+PRETTY_NAME="Gitea CLI"
+WEBSITE="https://gitea.com/gitea/cli"
+SUMMARY="The official CLI for Gitea (gt)"
